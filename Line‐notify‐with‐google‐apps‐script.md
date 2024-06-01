@@ -1,6 +1,6 @@
 # 連結google apps script到Line notify，主動推播訊息
 1. 登入[LINE notify](https://notify-bot.line.me/zh_TW/)
-2. 右上點選帳號下拉式選單 -> 點選"個人頁面" -> 發行存取權杖（開發人員用） -> 選擇"發行權杖" -> 填寫"權杖名稱"(顯示在如下範例處) -> 選擇要接收的聊天室(此例選1對1) -> 點選"發行" -> 複製"權杖代碼"(只會顯示一次)
+2. 右上點選帳號下拉式選單 -> 點選"個人頁面" -> 發行存取權杖（開發人員用）(Generate access token) -> 選擇"發行權杖"(Generate token) -> 填寫"權杖名稱"(顯示在如下範例處) -> 選擇要接收的聊天室(此例選1對1) -> 點選"發行" -> 複製"權杖代碼"(只會顯示一次)
 3. 安裝[Google Apps Script GitHub 助手](https://chrome.google.com/webstore/detail/google-apps-script-github/lfjcgcmkmjjlieihflfhjopckgpelofo?hl=zh-TW&utm_source=chrome-ntp-launcher)
 4. 進[Google Apps Script 主頁](https://script.google.com/home)，新建立一個專案
 5. 左上方更改專案名稱
