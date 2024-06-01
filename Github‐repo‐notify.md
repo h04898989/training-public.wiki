@@ -1,7 +1,7 @@
 # Github repo notify
 
 1. 登入[LINE notify](https://notify-bot.line.me/zh_TW/)
-2. 滑到下方 點選"可連動的服務" -> 點選"GitHub"
+2. 滑到下方 點選"可連動的服務" -> 點選"GitHub" -> 進入[LINE Notify 連動 Github](https://notify-bot.line.me/github/repos/select)的頁面
 
 ![image](https://github.com/h04898989/training/assets/30618021/dd6670aa-9381-441e-9f81-6ccfd17a2a01)
 
