@@ -1,4 +1,4 @@
-## Line
+## Outline
 - [Home](https://github.com/h04898989/training-public/wiki)
 - Line
   - [Line notify](https://github.com/h04898989/training-public/wiki/Line-notify)
