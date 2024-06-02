@@ -1,8 +1,8 @@
 # Outline
-- [連結google apps script到Line notify，主動推播訊息](https://github.com/h04898989/training/blob/main/project/line/line-notify-with-google-apps-script.md#%E9%80%A3%E7%B5%90google-apps-script%E5%88%B0line-notify%E4%B8%BB%E5%8B%95%E6%8E%A8%E6%92%AD%E8%A8%8A%E6%81%AF)
-- [Project: 定時推播低調股資訊到email](https://github.com/h04898989/training/blob/main/project/line/line-notify-with-google-apps-script.md#project-%E5%AE%9A%E6%99%82%E6%8E%A8%E6%92%AD%E4%BD%8E%E8%AA%BF%E8%82%A1%E8%B3%87%E8%A8%8A%E5%88%B0email)
-- [Project: 定時推播低調股資訊到Line Notify](https://github.com/h04898989/training/blob/main/project/line/line-notify-with-google-apps-script.md#project-%E5%AE%9A%E6%99%82%E6%8E%A8%E6%92%AD%E4%BD%8E%E8%AA%BF%E8%82%A1%E8%B3%87%E8%A8%8A%E5%88%B0line-notify)
-- [Reference](https://github.com/h04898989/training/blob/main/project/line/line-notify-with-google-apps-script.md#reference)
+- [連結google apps script到Line notify，主動推播訊息](https://github.com/h04898989/training-public/wiki/Line%E2%80%90notify%E2%80%90with%E2%80%90google%E2%80%90apps%E2%80%90script#%E9%80%A3%E7%B5%90google-apps-script%E5%88%B0line-notify%E4%B8%BB%E5%8B%95%E6%8E%A8%E6%92%AD%E8%A8%8A%E6%81%AF)
+- [Project: 定時推播低調股資訊到email](https://github.com/h04898989/training-public/wiki/Line%E2%80%90notify%E2%80%90with%E2%80%90google%E2%80%90apps%E2%80%90script#project-%E5%AE%9A%E6%99%82%E6%8E%A8%E6%92%AD%E4%BD%8E%E8%AA%BF%E8%82%A1%E8%B3%87%E8%A8%8A%E5%88%B0email)
+- [Project: 定時推播低調股資訊到Line Notify](https://github.com/h04898989/training-public/wiki/Line%E2%80%90notify%E2%80%90with%E2%80%90google%E2%80%90apps%E2%80%90script#project-%E5%AE%9A%E6%99%82%E6%8E%A8%E6%92%AD%E4%BD%8E%E8%AA%BF%E8%82%A1%E8%B3%87%E8%A8%8A%E5%88%B0line-notify)
+- [Reference](https://github.com/h04898989/training-public/wiki/Line%E2%80%90notify%E2%80%90with%E2%80%90google%E2%80%90apps%E2%80%90script#reference)
 
 ---
 
