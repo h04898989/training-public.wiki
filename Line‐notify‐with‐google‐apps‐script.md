@@ -60,6 +60,7 @@ function doPost() {
 # Project: 定時推播低調股資訊到Line Notify
 
 參考上一個project
+
 在pttPotentialStockCrawler.gs新增一個function doPost
 ```
 function doPost(msg) {
