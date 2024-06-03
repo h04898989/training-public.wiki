@@ -10,11 +10,11 @@ line_bot_api = "你的linebot CHANNEL_ACCESS_TOKEN"
 handler = "你的linebot CHANNEL_SECRET"
 callback_url = "你的linebot callback url"
 
-import os, urllib
-client_id = os.environ['NOTIFY_CLIENT_ID']
-client_secret = os.environ['NOTIFY_CLIENT_SECRET']
+import urllib
+line_notify_client_id = "你的line notify client id"
+line_notify_client_secret = "你的line notify client secret"
 redirect_uri = callback_url
-def create_auth_link(user_id, client_id=client_id, redirect_uri=redirect_uri):
+def create_auth_link(user_id, client_id=line_notify_client_id, redirect_uri=redirect_uri):
 
     data = {
         'response_type': 'code',
@@ -42,7 +42,7 @@ def callback_notify():
     #print(event.source.group_id)
 
     # Get Access-Token
-    access_token = get_token(code, client_id, client_secret, redirect_uri)
+    access_token = get_token(code, line_notify_client_id, line_notify_client_secret, redirect_uri)
     #print("AccessToken="+access_token)
     #print("Clinet_id"+client_id)
     google_sheet(client_id,access_token)
@@ -52,7 +52,7 @@ def callback_notify():
 
 #拿取幫綁訂人的access_token
 import json
-def get_token(code, client_id=client_id, client_secret=client_secret, redirect_uri=redirect_uri):
+def get_token(code, client_id=line_notify_client_id, client_secret=line_notify_client_secret, redirect_uri=redirect_uri):
     url = 'https://notify-bot.line.me/oauth/token'
     headers = { 'Content-Type': 'application/x-www-form-urlencoded' }
     data = {
