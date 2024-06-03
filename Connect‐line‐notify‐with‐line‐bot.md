@@ -81,3 +81,4 @@ def send_message(access_token, text_message):
 
 # Reference
 [Line Bot 之利用 Line Notify 突破限制吧！](https://okhand.org/post/line-bot2/)
+[串接Line Notify步驟記錄](https://hackmd.io/@leonsnoopy/rJk1hUkxE)
