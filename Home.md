@@ -14,5 +14,5 @@
   - [*How‐to‐develope‐github‐wiki](https://github.com/h04898989/training-public/wiki/How%E2%80%90to%E2%80%90develope%E2%80%90github%E2%80%90wiki)
   - [*synchronize‐the‐wiki‐page‐to‐the‐github-folder](https://github.com/h04898989/training-public/wiki/synchronize%E2%80%90the%E2%80%90wiki%E2%80%90page%E2%80%90to%E2%80%90the%E2%80%90github%E2%80%90folder)
 
-/* 尚未更新到private的repo
+\* 尚未更新到private的repo
 
