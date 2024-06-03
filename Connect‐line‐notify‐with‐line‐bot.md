@@ -44,8 +44,8 @@ def callback_notify():
     # Get Access-Token
     access_token = get_token(code, line_notify_client_id, line_notify_client_secret, redirect_uri)
     #print("AccessToken="+access_token)
-    #print("Clinet_id"+client_id)
-    google_sheet(client_id,access_token)
+    #print("Clinet_id"+line_notify_client_id)
+    google_sheet(line_notify_client_id,access_token)
     send_message(access_token,text_message="你好")   #發訊息
 
     return '恭喜完成 LINE Notify 連動！請關閉此視窗。'
