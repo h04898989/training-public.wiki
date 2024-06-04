@@ -80,5 +80,8 @@ def send_message(access_token, text_message):
 ```
 
 # Reference
-[Line Bot 之利用 Line Notify 突破限制吧！](https://okhand.org/post/line-bot2/)
-[串接Line Notify步驟記錄](https://hackmd.io/@leonsnoopy/rJk1hUkxE)
+- [Line Bot 之利用 Line Notify 突破限制吧！](https://okhand.org/post/line-bot2/)
+- [串接Line Notify步驟記錄](https://hackmd.io/@leonsnoopy/rJk1hUkxE)
+- [[上手 LINE Notify 不求人：一行代碼都不用寫的推播通知方法](https://blog.miniasp.com/post/2020/02/17/Go-Through-LINE-Notify-Without-Any-Code)](https://blog.miniasp.com/post/2020/02/17/Go-Through-LINE-Notify-Without-Any-Code): 如何從access_token抓到user_id或line_id
+- [flask-line-notify github](https://github.com/louis70109/flask-line-notify): 尚未看
+
