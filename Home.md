@@ -16,7 +16,7 @@
   - [*synchronize‐the‐wiki‐page‐to‐the‐github-folder](https://github.com/h04898989/training-public/wiki/synchronize%E2%80%90the%E2%80%90wiki%E2%80%90page%E2%80%90to%E2%80%90the%E2%80%90github%E2%80%90folder)
 - Python
   - [*requirements.txt](https://github.com/h04898989/training-public/wiki/requirements)
-- [Docker](https://github.com/h04898989/training-public/wiki/Docker)
+- [*Docker](https://github.com/h04898989/training-public/wiki/Docker)
 
 \* 尚未更新到private的repo
 
