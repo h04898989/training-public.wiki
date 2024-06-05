@@ -8,7 +8,7 @@
       - [Line‐notify‐with‐google‐apps‐script](https://github.com/h04898989/training-public/wiki/Line%E2%80%90notify%E2%80%90with%E2%80%90google%E2%80%90apps%E2%80%90script)
     - [Github‐repo‐notify](https://github.com/h04898989/training-public/wiki/Github%E2%80%90repo%E2%80%90notify)
     - [Line‐notify‐with‐IFTTT](https://github.com/h04898989/training-public/wiki/Line%E2%80%90notify%E2%80%90with%E2%80%90IFTTT)
-    - [Line‐connect‐gemini‐and‐fastapi](https://github.com/h04898989/training-public/wiki/Line%E2%80%90connect%E2%80%90gemini%E2%80%90and%E2%80%90fastapi)
+    - [*Line‐connect‐gemini‐and‐fastapi](https://github.com/h04898989/training-public/wiki/Line%E2%80%90connect%E2%80%90gemini%E2%80%90and%E2%80%90fastapi)
   - [*Connect‐line‐notify‐with‐line‐bot](https://github.com/h04898989/training-public/wiki/Connect%E2%80%90line%E2%80%90notify%E2%80%90with%E2%80%90line%E2%80%90bot)
   - [*Line‐chat‐bot‐account‐link](https://github.com/h04898989/training-public/wiki/Line%E2%80%90chat%E2%80%90bot%E2%80%90account%E2%80%90link)
   - [*Line‐bot‐connect‐LIFF](https://github.com/h04898989/training-public/wiki/Line%E2%80%90bot%E2%80%90connect%E2%80%90LIFF)
