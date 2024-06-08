@@ -4,6 +4,8 @@
 
 `sudo vim /etc/crontab`
 
+把開頭的`SHELL=/bin/sh`改為`SHELL=/bin/bash`
+
 ```
 # 每天凌晨4點執行自動重啟
 0  4    * * * root sudo reboot
