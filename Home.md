@@ -19,6 +19,7 @@
 - Python
   - [*requirements.txt](https://github.com/h04898989/training-public/wiki/requirements)
 - [*Docker](https://github.com/h04898989/training-public/wiki/Docker)
-
+- API
+  - [google‐drive‐api](https://github.com/h04898989/training-public/wiki/google%E2%80%90drive%E2%80%90api)
 \* 尚未更新到private的repo
 
